@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
+  <title id="title">JB Logistics 产品交互图</title>
+  <desc id="desc">以 JB Logistics 跨境家具平台为系统边界，展示与消费者、门店、运营、工厂、物流、支付及企业系统之间的交互。</desc>
+  <defs>
+    <style>
+      .title { font: 700 28px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #102a43; }
+      .subtitle { font: 14px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #486581; }
+      .center { fill: #ffe7c2; stroke: #c97a10; stroke-width: 3; rx: 22; ry: 22; }
+      .left { fill: #fff7e8; stroke: #c97a10; stroke-width: 2; rx: 18; ry: 18; }
+      .right { fill: #eff6ff; stroke: #4c6faf; stroke-width: 2; rx: 18; ry: 18; }
+      .bottom { fill: #f4f7fb; stroke: #7b8794; stroke-width: 2; rx: 18; ry: 18; }
+      .card-title { font: 700 16px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #102a43; }
+      .card-text { font: 14px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #243b53; }
+      .center-title { font: 700 24px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #102a43; }
+      .center-text { font: 16px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #243b53; }
+      .link-left { stroke: #c97a10; stroke-width: 2.5; fill: none; }
+      .link-right { stroke: #4c6faf; stroke-width: 2.5; fill: none; }
+      .link-bottom { stroke: #7b8794; stroke-width: 2.5; fill: none; }
+      .link-label { font: 13px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #243b53; }
+    </style>
+    <marker id="arrowLeft" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c97a10"/>
+    </marker>
+    <marker id="arrowRight" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4c6faf"/>
+    </marker>
+    <marker id="arrowBottom" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7b8794"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="920" fill="#ffffff"/>
+  <text x="40" y="48" class="title">JB Logistics 产品交互图</text>
+  <text x="40" y="78" class="subtitle">以系统为边界，展示平台与关键业务对象之间的交互关系</text>
+
+  <rect x="560" y="360" width="480" height="180" rx="22" ry="22" class="center"/>
+  <text x="800" y="415" text-anchor="middle" class="center-title">JB Logistics 跨境家具平台</text>
+  <text x="800" y="455" text-anchor="middle" class="center-text">门店展示下单 / 客户查单 / 订单履约跟踪</text>
+  <text x="800" y="485" text-anchor="middle" class="center-text">商品溯源 / 运营管理</text>
+
+  <rect x="90" y="180" width="220" height="130" rx="18" ry="18" class="left"/>
+  <text x="200" y="214" text-anchor="middle" class="card-title">消费者</text>
+  <text x="200" y="246" text-anchor="middle" class="card-text">浏览商品</text>
+  <text x="200" y="270" text-anchor="middle" class="card-text">提交订单</text>
+  <text x="200" y="294" text-anchor="middle" class="card-text">查询进度与溯源</text>
+
+  <rect x="90" y="370" width="220" height="130" rx="18" ry="18" class="left"/>
+  <text x="200" y="404" text-anchor="middle" class="card-title">门店导购 / 店员</text>
+  <text x="200" y="436" text-anchor="middle" class="card-text">辅助客户选品</text>
+  <text x="200" y="460" text-anchor="middle" class="card-text">平板代客下单</text>
+  <text x="200" y="484" text-anchor="middle" class="card-text">门店成交支持</text>
+
+  <rect x="90" y="560" width="220" height="130" rx="18" ry="18" class="left"/>
+  <text x="200" y="594" text-anchor="middle" class="card-title">门店大屏终端</text>
+  <text x="200" y="626" text-anchor="middle" class="card-text">商品展示</text>
+  <text x="200" y="650" text-anchor="middle" class="card-text">触控浏览</text>
+  <text x="200" y="674" text-anchor="middle" class="card-text">门店场景化导购</text>
+
+  <rect x="1290" y="180" width="220" height="130" rx="18" ry="18" class="right"/>
+  <text x="1400" y="214" text-anchor="middle" class="card-title">运营 / 管理者</text>
+  <text x="1400" y="246" text-anchor="middle" class="card-text">维护商品与订单</text>
+  <text x="1400" y="270" text-anchor="middle" class="card-text">更新履约节点</text>
+  <text x="1400" y="294" text-anchor="middle" class="card-text">查看经营数据</text>
+
+  <rect x="1290" y="370" width="220" height="130" rx="18" ry="18" class="right"/>
+  <text x="1400" y="404" text-anchor="middle" class="card-title">工厂 / 供应商</text>
+  <text x="1400" y="436" text-anchor="middle" class="card-text">接收订单需求</text>
+  <text x="1400" y="460" text-anchor="middle" class="card-text">回传生产、质检、包装状态</text>
+
+  <rect x="1290" y="560" width="220" height="130" rx="18" ry="18" class="right"/>
+  <text x="1400" y="594" text-anchor="middle" class="card-title">物流 / 仓储 / 配送方</text>
+  <text x="1400" y="626" text-anchor="middle" class="card-text">回传海运、清关、入仓</text>
+  <text x="1400" y="650" text-anchor="middle" class="card-text">与配送节点</text>
+
+  <rect x="470" y="780" width="180" height="70" rx="18" ry="18" class="bottom"/>
+  <text x="560" y="822" text-anchor="middle" class="card-title">支付服务</text>
+
+  <rect x="710" y="780" width="180" height="70" rx="18" ry="18" class="bottom"/>
+  <text x="800" y="822" text-anchor="middle" class="card-title">ERP / WMS / 财务系统</text>
+
+  <rect x="950" y="780" width="220" height="70" rx="18" ry="18" class="bottom"/>
+  <text x="1060" y="814" text-anchor="middle" class="card-title">消息通知渠道</text>
+  <text x="1060" y="838" text-anchor="middle" class="card-text">短信 / 邮件 / WhatsApp / 微信</text>
+
+  <path d="M310 245 L560 410" class="link-left" marker-end="url(#arrowLeft)"/>
+  <text x="395" y="305" class="link-label">下单 / 查单 / 看进度</text>
+
+  <path d="M310 435 L560 440" class="link-left" marker-end="url(#arrowLeft)"/>
+  <text x="392" y="428" class="link-label">辅助销售 / 代客下单</text>
+
+  <path d="M310 625 L560 490" class="link-left" marker-end="url(#arrowLeft)"/>
+  <text x="390" y="566" class="link-label">展示与触控导购</text>
+
+  <path d="M1290 245 L1040 410" class="link-right" marker-end="url(#arrowRight)"/>
+  <text x="1100" y="304" class="link-label">运营维护 / 经营分析</text>
+
+  <path d="M1290 435 L1040 440" class="link-right" marker-end="url(#arrowRight)"/>
+  <text x="1120" y="428" class="link-label">生产状态回传</text>
+
+  <path d="M1290 625 L1040 490" class="link-right" marker-end="url(#arrowRight)"/>
+  <text x="1125" y="566" class="link-label">物流节点回传</text>
+
+  <path d="M700 540 L590 780" class="link-bottom" marker-end="url(#arrowBottom)"/>
+  <text x="610" y="676" class="link-label">支付 / 退款</text>
+
+  <path d="M800 540 L800 780" class="link-bottom" marker-end="url(#arrowBottom)"/>
+  <text x="820" y="676" class="link-label">订单 / 库存 / 财务同步</text>
+
+  <path d="M900 540 L1060 780" class="link-bottom" marker-end="url(#arrowBottom)"/>
+  <text x="950" y="676" class="link-label">状态通知</text>
+</svg>
